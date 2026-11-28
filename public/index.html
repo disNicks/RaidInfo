@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111714"><meta name="description" content="RaidInfo — интерактивные карты Tarkov, задания и подготовка к рейду. Работает локально.">
+  <title>RaidInfo — карта рейда</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="app"><div class="boot">RAID<span>INFO</span><small>Загрузка карт и заданий…</small></div></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal"></dialog>
+  <input type="file" id="log-file" accept=".log,.txt" multiple hidden>
+  <input type="file" id="save-file" accept=".json" hidden>
+  <script type="module" src="/app.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "raidinfo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline map and quest companion for Escape from Tarkov",
+  "scripts": {
+    "start": "node launcher/local.mjs",
+    "test": "node --test",
+    "data:fetch": "node tools/fetch-data.mjs --refresh",
+    "data:build": "node tools/build-data.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
