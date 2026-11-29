@@ -1,0 +1,12 @@
+﻿RaidInfo 0.1.0 для Windows x64
+
+Запустите Start-RaidInfo.vbs. RaidInfo откроется в браузере и будет работать в фоне.
+Node.js уже находится в папке runtime. Дополнительная установка не требуется.
+
+При первом запуске проверьте папки EFT и выберите клавишу скриншота.
+Номер версии находится внизу окна «Настройки».
+Чтобы полностью закрыть RaidInfo, нажмите правой кнопкой на значок R рядом с часами Windows и выберите «Завершить RaidInfo».
+
+Карты созданы Shebuka / The Hideout: https://github.com/the-hideout/tarkov-dev-svg-maps
+В RaidInfo цвета карт изменены через CSS. Лицензия CC BY-NC-SA 4.0: public/maps/LICENSE.md
+Задания и данные: Tarkov.dev (https://tarkov.dev/).

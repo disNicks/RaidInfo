@@ -3,12 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Offline map and quest companion for Escape from Tarkov",
+  "description": "Local Escape from Tarkov map and quest companion",
   "scripts": {
-    "start": "node launcher/local.mjs",
+    "start": "node server.mjs",
     "test": "node --test",
     "data:fetch": "node tools/fetch-data.mjs --refresh",
-    "data:build": "node tools/build-data.mjs"
+    "data:build": "node tools/build-data.mjs",
+    "data:gunsmith": "node tools/build-gunsmith.mjs",
+    "start:rooms": "node team-server.mjs"
   },
   "engines": {
     "node": ">=22"

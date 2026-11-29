@@ -1,5 +1,9 @@
 node_modules/
-runtime/
+.local/
 data/raw/
-*.log
+runtime/
+releases/
 artifacts/
+*.log
+*.zip
+*.env
